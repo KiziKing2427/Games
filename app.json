@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Vocabs",
-    "slug": "Vocabs",
+    "name": "kiziGames",
+    "slug": "kizigames",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "splash": {
       "image": "./assets/splash.png",
       "resizeMode": "contain",
@@ -15,16 +15,46 @@
       "**/*"
     ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kizi.kizigames07",
+      "newArchEnabled": true
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "package": "com.kizi.kizigames2427",
+      "versionCode": 6,
+      "softwareKeyboardLayoutMode": "pan",
+      "permissions": [],
+      "newArchEnabled": true
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableProguardInReleaseBuilds": true,
+            "extraMavenRepos": []
+          },
+          "ios": {
+            "extraPods": []
+          }
+        }
+      ],
+      "expo-audio",
+      "expo-video"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d953ef89-5158-432b-9adb-f289601ddffb"
+      }
+    },
+    "owner": "kizi"
   }
 }

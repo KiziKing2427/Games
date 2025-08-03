@@ -9,13 +9,73 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "~50.0.14",
-    "expo-status-bar": "~1.11.1",
-    "react": "18.2.0",
-    "react-native": "0.73.6"
+    "@expo/vector-icons": "14.1.0",
+    "@react-native-async-storage/async-storage": "2.1.2",
+    "@react-native-community/masked-view": "^0.1.11",
+    "@react-navigation/native": "^6.1.18",
+    "@react-navigation/stack": "^6.4.1",
+    "@shopify/react-native-skia": "v2.0.0-next.4",
+    "compromise": "^14.13.0",
+    "deprecated-react-native-prop-types": "^5.0.0",
+    "ethers": "^6.13.2",
+    "expo": "^53.0.20",
+    "expo-audio": "~0.4.8",
+    "expo-av": "~15.1.7",
+    "expo-build-properties": "~0.14.8",
+    "expo-clipboard": "~7.1.5",
+    "expo-crypto": "~14.1.5",
+    "expo-font": "~13.3.2",
+    "expo-haptics": "~14.1.4",
+    "expo-notifications": "~0.31.4",
+    "expo-sensors": "~14.1.4",
+    "expo-speech": "~13.1.7",
+    "expo-splash-screen": "~0.30.10",
+    "expo-status-bar": "~2.2.3",
+    "expo-video": "~2.2.2",
+    "fuse.js": "^7.0.0",
+    "mathjs": "^13.1.1",
+    "natural": "^8.0.1",
+    "react": "^19.0.0",
+    "react-native": "^0.79.5",
+    "react-native-crypto": "^2.2.0",
+    "react-native-dotenv": "^3.4.11",
+    "react-native-drax": "^0.10.3",
+    "react-native-fast-image": "^8.6.3",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-randombytes": "^3.6.1",
+    "react-native-reanimated": "~3.17.4",
+    "react-native-responsive-dimensions": "^3.1.1",
+    "react-native-responsive-screen": "^1.4.2",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "~4.11.1",
+    "react-native-sound": "^0.11.2",
+    "react-native-svg": "15.11.2",
+    "react-native-tilt": "^0.0.1",
+    "react-native-vector-icons": "^10.1.0",
+    "react-native-webview": "13.13.5",
+    "react-native-youtube": "^2.0.2",
+    "react-navigation": "^5.0.0",
+    "web3": "^4.13.0",
+    "lottie-react-native": "7.2.2",
+    "expo-blur": "~14.1.5"
   },
   "devDependencies": {
-    "@babel/core": "^7.20.0"
+    "@babel/core": "^7.20.0",
+    "@types/react": "~19.0.10",
+    "typescript": "~5.8.3"
+  },
+  "expo": {
+    "doctor": {
+      "reactNativeDirectoryCheck": {
+        "exclude": [
+          "react-native-crypto",
+          "react-native-randombytes",
+          "react-native-responsive-screen",
+          "react-native-youtube"
+        ],
+        "listUnknownPackages": false
+      }
+    }
   },
   "private": true
 }
